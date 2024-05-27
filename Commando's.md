@@ -28,3 +28,25 @@ setfacl -m g:groupB:r-x /home/samba/Test      "Toegang verlenen aan bepaalde gro
 
 setfacl -m o::--- /home/samba/Test            "Geen toegang voor other"
 
+user   group   other
+rwx      rwx    rwx
+
+
+0 No_Permission
+1  x 
+2  w 
+4  r
+
+770
+
+* * * * *
+
+* minuten            0 – 59
+
+* uur van de dag     0 – 24 
+
+* dag van de maand   1 – 31
+
+* maand van het jaar 1 – 12
+
+* dag van de week    0 – 6 (0 = zondag)
